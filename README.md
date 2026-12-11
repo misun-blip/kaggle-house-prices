@@ -86,11 +86,16 @@ python models/linear_regression/train.py --help
 
 ## 远端
 
+已推送到 GitHub：[misun-blip/kaggle-house-prices](https://github.com/misun-blip/kaggle-house-prices)（私有仓，远端名 `origin`，SSH 方式）。
+`main` 与四个 `model/*` 分支都在远端：
+
 ```bash
-git remote add origin <仓库地址>
-git push -u origin main
-git push origin --all          # 或逐个推送 model/* 分支
+git clone git@github.com:misun-blip/kaggle-house-prices.git
+cd kaggle-house-prices
+git branch -a
 ```
+
+公开仓库前请注意：`data/` 里是 House Prices 竞赛数据，公开再分发前先确认竞赛规则。
 
 ## 背景
 
