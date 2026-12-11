@@ -1,0 +1,13 @@
+{
+  "torch_adam_valid_log_rmse": 0.14079605042934418,
+  "parallel_adam_valid_log_rmse": 0.1407960206270218,
+  "absolute_difference": 2.9802322387695312e-08,
+  "fold": 1,
+  "lr": 0.3,
+  "weight_decay": 0.03,
+  "batch_size": 32,
+  "num_epochs": 3000,
+  "weight_abs_median": 2241.465576171875,
+  "weight_abs_max": 12492.673828125,
+  "bias": 5727.76416015625
+}

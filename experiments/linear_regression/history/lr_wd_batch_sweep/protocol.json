@@ -1,0 +1,59 @@
+{
+  "model": "330-feature linear regression, raw dollar target",
+  "training_loss": "mean squared error on raw SalePrice",
+  "optimizer": "Adam betas=(0.9,0.999), eps=1e-8, coupled weight decay on weights AND bias",
+  "folds": "same five contiguous folds as notebook",
+  "preprocessing": "same train+test feature-only preprocessing as notebook",
+  "lr": [
+    0.001,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1,
+    3,
+    5
+  ],
+  "weight_decay": [
+    0,
+    0.0001,
+    0.001,
+    0.01,
+    0.03,
+    0.1,
+    0.3
+  ],
+  "batch_size": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "checkpoints": [
+    100,
+    300,
+    1000,
+    3000
+  ],
+  "initial_seed": 42,
+  "comparison": "shared initial weights and minibatch order within each fold/batch",
+  "limitations": "CV used for tuning and epoch selection; no nested CV or Kaggle submission",
+  "torch": "2.14.1",
+  "target_mean": 180921.203125,
+  "reference_check": "100 updates match torch.optim.Adam, rtol=2e-5 atol=2e-4",
+  "elapsed_seconds": 239.7,
+  "grid_trajectories": 280,
+  "grid_checkpoints": 1120,
+  "best_grid_setting": {
+    "seed": 42.0,
+    "lr": 0.3,
+    "weight_decay": 0.03,
+    "batch_size": 32.0,
+    "num_epochs": 3000.0,
+    "train_log_rmse": 0.1272869661450386,
+    "valid_log_rmse": 0.1452249675989151,
+    "fold_std": 0.010088443574212786,
+    "folds_done": 5.0
+  }
+}

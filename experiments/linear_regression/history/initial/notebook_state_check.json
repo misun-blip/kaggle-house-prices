@@ -1,0 +1,19 @@
+{
+  "repeat_preprocessing_identical": true,
+  "k": 5,
+  "num_epochs": 1000,
+  "lr": 5,
+  "weight_decay": 0,
+  "batch_size": 64,
+  "seed": 42,
+  "train_log_rmse": 0.12028156667947769,
+  "valid_log_rmse": 0.16607902944087982,
+  "code": "exact notebook functions, patched preprocessing",
+  "faulty_repeated_normalization_fold_valid_scores": [
+    3.887353,
+    3.769014,
+    3.732146,
+    3.727166,
+    3.152963
+  ]
+}
