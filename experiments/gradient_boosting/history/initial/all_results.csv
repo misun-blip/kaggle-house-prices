@@ -1,0 +1,5 @@
+model,params,seed,num_epochs,k,train_log_rmse,valid_log_rmse,fold_std,folds_done,experiment
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,5,0.0793392986602158,0.1265533651435571,0.0117434301282635,5,initial
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,5,0.0989350612660301,0.1276349713838701,0.0140777342971727,5,initial
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 7, ""random_state"": 42}",42,0,5,0.0705019786608964,0.1284268255230272,0.0085848584149688,5,initial
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 15, ""random_state"": 42}",42,0,5,0.0410452943706382,0.1294125935637142,0.0078525214587979,5,initial

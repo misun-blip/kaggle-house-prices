@@ -1,0 +1,21 @@
+model,params,seed,num_epochs,fold,k,train_log_rmse,valid_log_rmse
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,1,5,0.1025990509145098,0.1093805802923637
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,2,5,0.0960256481066465,0.1456240604560202
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,3,5,0.0970935013642327,0.1271107386322298
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,4,5,0.1013210362416037,0.1151166370430915
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,5,5,0.0976360697031576,0.1409428404956453
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,1,5,0.0818388005512874,0.1126204788328122
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,2,5,0.0776430648518097,0.1411087303658895
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,3,5,0.0770528181510361,0.1289196257444327
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,4,5,0.0806762903488346,0.1133651656678651
+gradient_boosting_log,"{""learning_rate"": 0.03, ""loss"": ""huber"", ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 600, ""random_state"": 42}",42,0,5,5,0.0794855193981112,0.1367528251067861
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 7, ""random_state"": 42}",42,0,1,5,0.0717496947524097,0.1175544636808574
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 7, ""random_state"": 42}",42,0,2,5,0.0697306247725524,0.1410957381250959
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 7, ""random_state"": 42}",42,0,3,5,0.0698813377788401,0.1307918621115328
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 7, ""random_state"": 42}",42,0,4,5,0.0718912885752371,0.1202004412024666
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 7, ""random_state"": 42}",42,0,5,5,0.0692569474254429,0.132491622495183
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 15, ""random_state"": 42}",42,0,1,5,0.0429123633223902,0.1234004861920776
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 15, ""random_state"": 42}",42,0,2,5,0.0393860688770147,0.1405357764531282
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 15, ""random_state"": 42}",42,0,3,5,0.0402396434684495,0.1343974507642822
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 15, ""random_state"": 42}",42,0,4,5,0.0414243645299235,0.1183385545353715
+histogram_boosting_log,"{""early_stopping"": false, ""l2_regularization"": 10, ""learning_rate"": 0.05, ""max_iter"": 500, ""max_leaf_nodes"": 15, ""random_state"": 42}",42,0,5,5,0.041264031655413,0.1303906998737114
