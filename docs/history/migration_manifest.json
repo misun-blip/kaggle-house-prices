@@ -1,146 +1,147 @@
 {
-  "source_root": "/Users/misun/d2l-pytorch",
-  "destination_root": "/Users/misun/大四上杂项/kaggle-house-prices",
+  "source_root": "d2l-pytorch（教材检出；路径已改为相对）",
+  "destination_root": "仓库根目录",
   "migration_date": "2026-12-11",
   "files": [
     {
-      "source": "/Users/misun/d2l-pytorch/scripts/benchmark_house_prices.py",
+      "source": "scripts/benchmark_house_prices.py",
       "destination": "scripts/benchmark_house_prices.py",
       "sha256": "2273343df5e5eeb8d552012fe4d250ab4fc396b0be0f48d72e9d2c664057bd7e",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/scripts/sweep_house_prices.py",
+      "source": "scripts/sweep_house_prices.py",
       "destination": "scripts/sweep_house_prices.py",
       "sha256": "bcfee5d951b7c64fb15bd2ebb3c9a2861625c69dc66713ecad4d45a9a3e4ac06",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/all_results.csv",
+      "source": "experiments/house_prices/all_results.csv",
       "destination": "experiments/house_prices/all_results.csv",
       "sha256": "03834af74e513882ceb869132b5c8b4700de6b29be34c9f58117014a2cf4b3d4",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/fine/fold_scores.csv",
+      "source": "experiments/house_prices/fine/fold_scores.csv",
       "destination": "experiments/house_prices/fine/fold_scores.csv",
       "sha256": "a878c1b7ee2ece90bc1f6c0685d105a02fcaaf40d458f29fa1123f00aabf2cc8",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/fine/results.csv",
+      "source": "experiments/house_prices/fine/results.csv",
       "destination": "experiments/house_prices/fine/results.csv",
       "sha256": "4608808b7d7fb769cd34ed8ad4c189d6b52bc5c999f224d8ab38ab9db343f60e",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/fold_scores.csv",
+      "source": "experiments/house_prices/fold_scores.csv",
       "destination": "experiments/house_prices/fold_scores.csv",
       "sha256": "b722697f5db93e79fdbb04b1aa359ce0fe7b8e780431350f440afd5804609184",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/lr_wd_batch_sweep/best_epoch_per_setting.csv",
+      "source": "experiments/house_prices/lr_wd_batch_sweep/best_epoch_per_setting.csv",
       "destination": "experiments/house_prices/lr_wd_batch_sweep/best_epoch_per_setting.csv",
       "sha256": "429f79fb4e37753faafc06fafe16e00b39bb45de647368854e5ffd030dd9a7fe",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/lr_wd_batch_sweep/best_per_lr.csv",
+      "source": "experiments/house_prices/lr_wd_batch_sweep/best_per_lr.csv",
       "destination": "experiments/house_prices/lr_wd_batch_sweep/best_per_lr.csv",
       "sha256": "ff20ef84d21058c079a0b6e11fefbac647aa3d3b92a5027c66c739ce950504a2",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/lr_wd_batch_sweep/comparison.png",
+      "source": "experiments/house_prices/lr_wd_batch_sweep/comparison.png",
       "destination": "experiments/house_prices/lr_wd_batch_sweep/comparison.png",
       "sha256": "9aadecb12e222a8e67c2ceb8dbdb501d678d116bb43c7a1bd643a93ded815298",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/lr_wd_batch_sweep/fold_scores.csv",
+      "source": "experiments/house_prices/lr_wd_batch_sweep/fold_scores.csv",
       "destination": "experiments/house_prices/lr_wd_batch_sweep/fold_scores.csv",
       "sha256": "7ac009c28fb407ec5ac304b573c519ec5b3a2e041c357661db407d326d6cf1bb",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/lr_wd_batch_sweep/protocol.json",
+      "source": "experiments/house_prices/lr_wd_batch_sweep/protocol.json",
       "destination": "experiments/house_prices/lr_wd_batch_sweep/protocol.json",
       "sha256": "c35636772e292356ad5347635998315fc8e1601d5d76a5a0236a07b19a00ace8",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/lr_wd_batch_sweep/pytorch_reference_check.json",
+      "source": "experiments/house_prices/lr_wd_batch_sweep/pytorch_reference_check.json",
       "destination": "experiments/house_prices/lr_wd_batch_sweep/pytorch_reference_check.json",
       "sha256": "f8a45387668089d440c904e68734871865ef9a252a5027eb60188161c0bcc2e9",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/lr_wd_batch_sweep/results.csv",
+      "source": "experiments/house_prices/lr_wd_batch_sweep/results.csv",
       "destination": "experiments/house_prices/lr_wd_batch_sweep/results.csv",
       "sha256": "86c76aaeca076d808a0603ecf6c0fbcadbd33d4896cb0a4d869e5f93857e2faa",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/notebook_state_check.json",
+      "source": "experiments/house_prices/notebook_state_check.json",
       "destination": "experiments/house_prices/notebook_state_check.json",
       "sha256": "d2e5b7261252ad453ef8c3462774c069ed4c9594b9d838f32c59294bc1b95dee",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/protocol.json",
+      "source": "experiments/house_prices/protocol.json",
       "destination": "experiments/house_prices/protocol.json",
       "sha256": "f1d0e779b01ee6f626bf5b1e3b5104b76cb6971c47eb17c76c37e81f59c2fa8e",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/experiments/house_prices/results.csv",
+      "source": "experiments/house_prices/results.csv",
       "destination": "experiments/house_prices/results.csv",
       "sha256": "3c9477f5887734befebb45dcd669cc7904aae72d144a8862c2182514157744c1",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/data/kaggle_house_pred_train.csv",
+      "source": "data/kaggle_house_pred_train.csv",
       "destination": "data/kaggle_house_pred_train.csv",
       "sha256": "1e18addf81e5e4d347cc17ee6075bbe4a42b7fa26b9e5b063e8f692a5f929d41",
       "remove_from_textbook": false
     },
     {
-      "source": "/Users/misun/d2l-pytorch/data/kaggle_house_pred_test.csv",
+      "source": "data/kaggle_house_pred_test.csv",
       "destination": "data/kaggle_house_pred_test.csv",
       "sha256": "8fdd3d829d4d986b58f845c9553b225e67dd8383624d90fb6ca1d4bed5798c1e",
       "remove_from_textbook": false
     },
     {
-      "source": "/Users/misun/d2l-pytorch/chapter_multilayer-perceptrons/kaggle-house-price.ipynb",
+      "source": "chapter_multilayer-perceptrons/kaggle-house-price.ipynb",
       "destination": "notebooks/kaggle-house-price.ipynb",
       "sha256": "4bbaec22914769ccc7c054770f88a397eca51d2d9b717b277252fc05977731cc",
       "remove_from_textbook": false
     },
     {
-      "source": "/Users/misun/d2l-pytorch/chapter_multilayer-perceptrons/submission.csv",
+      "source": "chapter_multilayer-perceptrons/submission.csv",
       "destination": "submissions/submission.csv",
       "sha256": "67f54030380a343047474634056b1f8b133a4b6b01c672cc901f03180d05f2f3",
       "remove_from_textbook": true
     },
     {
-      "source": "/Users/misun/d2l-pytorch/img/kaggle.png",
+      "source": "img/kaggle.png",
       "destination": "img/kaggle.png",
       "sha256": "d9b6dd4a7b53be98c6800f1e403893da7fc3bbda56afa21ffb64eba4d7696ba5",
       "remove_from_textbook": false
     },
     {
-      "source": "/Users/misun/d2l-pytorch/img/house-pricing.png",
+      "source": "img/house-pricing.png",
       "destination": "img/house-pricing.png",
       "sha256": "fc597f6c50baf7f0c627889934b3b78a0f5119520fed8f439fb34b35b47e7d54",
       "remove_from_textbook": false
     },
     {
-      "source": "/Users/misun/d2l-pytorch/img/kaggle-submit2.png",
+      "source": "img/kaggle-submit2.png",
       "destination": "img/kaggle-submit2.png",
       "sha256": "43e62fa19cb5858361f4b598727534d1776717758ff716403b5d265810ab6b75",
       "remove_from_textbook": false
     }
   ],
-  "textbook_policy": "Preserve current textbook notebook and its input data cache; remove only verified migrated house-price research scripts, results and the generated house-price submission."
+  "textbook_policy": "Preserve current textbook notebook and its input data cache; remove only verified migrated house-price research scripts, results and the generated house-price submission.",
+  "note": "source / destination 是拆分支之前的旧布局（单仓、scripts + experiments/house_prices）。拆成 main + model/* 之后，这些内容分别落在各模型分支的 models/<模型>/ 与 experiments/<模型>/history/ 下。sha256 记录的是迁移当时文件的校验值。"
 }
