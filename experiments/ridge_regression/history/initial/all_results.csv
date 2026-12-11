@@ -1,0 +1,9 @@
+model,params,seed,num_epochs,k,train_log_rmse,valid_log_rmse,fold_std,folds_done,experiment
+ridge_log,"{""alpha"": 10, ""solver"": ""cholesky""}",42,0,5,0.1089506715536117,0.1395356297492981,0.0252083047970404,5,initial
+ridge_log,"{""alpha"": 100, ""solver"": ""cholesky""}",42,0,5,0.1242736294865608,0.1414207205176353,0.0260164300062269,5,initial
+ridge_log,"{""alpha"": 1, ""solver"": ""cholesky""}",42,0,5,0.097218906879425,0.1445191591978073,0.026175045143611,5,initial
+ridge_log,"{""alpha"": 1000, ""solver"": ""cholesky""}",42,0,5,0.1491329669952392,0.1551185816526413,0.0209181752932765,5,initial
+ridge_raw,"{""alpha"": 100, ""solver"": ""cholesky""}",42,0,5,0.1307323276996612,0.1454858869314193,0.008921542313683,5,initial
+ridge_raw,"{""alpha"": 1000, ""solver"": ""cholesky""}",42,0,5,0.1461874067783355,0.1504724740982055,0.0119154870482663,5,initial
+ridge_raw,"{""alpha"": 10, ""solver"": ""cholesky""}",42,0,5,0.1224212631583213,0.1540093213319778,0.0077990845434565,5,initial
+ridge_raw,"{""alpha"": 1, ""solver"": ""cholesky""}",42,0,5,0.1125208005309104,0.1671291589736938,0.0096918626577089,5,initial
