@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "n_rows": 1460,
+  "n_features": 330,
+  "split": "contiguous equal-size folds, matching notebook",
+  "preprocessing": "notebook: train+test feature scaling and one-hot encoding before CV",
+  "target_labels": "training CSV only; no external or test labels",
+  "metric": "mean of per-fold RMSE(log(predicted price), log(actual price))",
+  "limitations": "Tuning CV estimates; no nested CV or Kaggle score. No outlier removal.",
+  "torch": "2.14.1",
+  "pandas": "2.0.3",
+  "elapsed_seconds": 241.3,
+  "configurations_completed": 50,
+  "scope": "原始 benchmark 是多模型混跑；这里是保留在 mlp 分支上的协议副本",
+  "provenance": "migrated from pre-branch experiments/house_prices/"
+}
